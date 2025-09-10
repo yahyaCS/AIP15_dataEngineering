@@ -1,0 +1,581 @@
+timestamp,message
+1757532829633,"DEBUG	2025-09-10T19:33:49,632	4105	com.amazonaws.services.glue.launch.helpers.LaunchUtils$	[main]	121	log4j2.configurationFile=/tmp/glue-7974250515272191268log4j2.properties
+"
+1757532830956,"INFO	2025-09-10T19:33:50,955	5428	com.amazonaws.services.glue.utils.concurrent.PythonModuleTask	[pool-4-thread-1]	25	Setting Up Virtual Env and Application/Customer Provided Python Modules started in async mode
+"
+1757532830960,"INFO	2025-09-10T19:33:50,960	5433	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute python3.11 -m venv --clear /tmp/glue_venv
+"
+1757532830968,"INFO	2025-09-10T19:33:50,968	5441	com.amazonaws.services.glue.launch.helpers.PrepareLaunchProperties	[main]	89	Get job script: glue-logs-parse.py.
+"
+1757532830969,"DEBUG	2025-09-10T19:33:50,968	5441	com.amazonaws.services.glue.PrepareLaunch	[main]	281	prepareCmd is Invoked 
+"
+1757532830975,"DEBUG	2025-09-10T19:33:50,972	5445	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	240	Created symlink: /tmp/fysQQH-AwsGlueMLLibs.jar -> /tmp/glue-job-13180705340278510238/jars/fysQQH-AwsGlueMLLibs.jar
+"
+1757532830975,"DEBUG	2025-09-10T19:33:50,973	5446	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	240	Created symlink: /tmp/IQlSa5-aws-glue-di-package-5.0.711.jar -> /tmp/glue-job-13180705340278510238/jars/IQlSa5-aws-glue-di-package-5.0.711.jar
+"
+1757532830979,"DEBUG	2025-09-10T19:33:50,974	5447	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	240	Created symlink: /tmp/wkUQYg-AwsGlueMLLibs.py.zip -> /tmp/glue-job-13180705340278510238/python/wkUQYg-AwsGlueMLLibs.py.zip
+"
+1757532830981,"DEBUG	2025-09-10T19:33:50,981	5454	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	240	Created symlink: /tmp/smtAt5-AWSGlueDataplanePython-5.0.711.py.zip -> /tmp/glue-job-13180705340278510238/python/smtAt5-AWSGlueDataplanePython-5.0.711.py.zip
+"
+1757532831021,"INFO	2025-09-10T19:33:51,021	5494	com.amazonaws.services.glue.launch.helpers.SparkPropsManagerHelper	[main]	99	
+proxy {
+  host = null
+  port = -1
+}
+"
+1757532831028,"INFO	2025-09-10T19:33:51,028	5501	com.amazonaws.services.glue.utils.EndpointConfig$	[main]	36	 STAGE is prod
+"
+1757532831239,"INFO	2025-09-10T19:33:51,239	5712	com.amazonaws.services.glue.utils.EndpointConfig$	[main]	90	Endpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.us-east-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.us-east-1.amazonaws.com, jes.endpoint=https://glue-jes-prod.us-east-1.amazonaws.com, region=us-east-1}
+"
+1757532831278,"INFO	2025-09-10T19:33:51,278	5751	com.amazonaws.services.glue.utils.AWSClientUtils$	[main]	98	AWSClientUtils: create aws sts client with conf: proxy hostnull, proxy port 0
+"
+1757532831931,"INFO	2025-09-10T19:33:51,930	6403	com.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy	[main]	198	initializing AutoDebuggingProxy
+"
+1757532831952,"INFO	2025-09-10T19:33:51,952	6425	com.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy	[main]	203	registering spark listeners
+"
+1757532831981,"INFO	2025-09-10T19:33:51,981	6454	com.amazonaws.services.glue.launch.helpers.SparkPropsManagerHelper	[main]	113	optimizeParallelismConfigs started 
+"
+1757532831988,"DEBUG	2025-09-10T19:33:51,987	6460	com.amazonaws.services.glue.launch.helpers.SparkPropsManager	[main]	330	About to set PROXY_DISABLED and PROXY_DISABLED_V2 values false , false 
+"
+1757532831988,"INFO	2025-09-10T19:33:51,988	6461	com.amazonaws.services.glue.launch.helpers.LoggerPropsManager	[main]	31	setupLoggerProperties...
+"
+1757532831997,"WARN	2025-09-10T19:33:51,990	6463	com.amazonaws.services.glue.launch.helpers.LoggerPropsManager	[main]	60	Logger setup failed for exception analysis: Cannot invoke ""java.net.URL.toURI()"" because the return value of ""java.lang.Class.getResource(String)"" is null
+"
+1757532832003,"INFO	2025-09-10T19:33:52,002	6475	com.amazonaws.services.glue.FileDownloader	[main]	95	downloading /tmp/glue-7974250515272191268log4j2.properties file to destination location: /tmp/glue-job-13180705340278510238/glue-7974250515272191268log4j2.properties
+"
+1757532832525,"INFO	2025-09-10T19:33:52,524	6997	com.amazonaws.services.glue.launch.helpers.LoggerPropsManager	[main]	78	setting up the log4j.configurationFile=/tmp/glue-job-13180705340278510238/glue-7974250515272191268log4j2.properties
+"
+1757532832555,"INFO	2025-09-10T19:33:52,555	7028	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/aws_glue_connectors
+"
+1757532832557,"INFO	2025-09-10T19:33:52,556	7029	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/aws_glue_connectors/selected
+"
+1757532832557,"INFO	2025-09-10T19:33:52,557	7030	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/exception_catch
+"
+1757532832558,"INFO	2025-09-10T19:33:52,558	7031	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/amazon
+"
+1757532832559,"INFO	2025-09-10T19:33:52,559	7032	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/amazon/certs
+"
+1757532832560,"INFO	2025-09-10T19:33:52,560	7033	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/aws_glue_connectors/selected/native
+"
+1757532832561,"INFO	2025-09-10T19:33:52,561	7034	com.amazonaws.services.glue.PrepareLaunch	[main]	264	Creating directory /tmp/glue-job-13180705340278510238/aws_glue_connectors/marketplace
+"
+1757532832716,"INFO	2025-09-10T19:33:52,716	7189	com.amazonaws.services.glue.launch.helpers.ConnectionsManager	[main]	78	GLUE_CONNECTIVITY: attached connection types: ListBuffer()
+"
+1757532832993,"INFO	2025-09-10T19:33:52,992	7465	com.amazonaws.services.glue.PrepareLaunch	[main]	194	list of connectors to be added in classpath: List()
+"
+1757532832993,"DEBUG	2025-09-10T19:33:52,993	7466	com.amazonaws.services.glue.PrepareLaunch	[main]	206	prepareClasspath is Invoked...
+"
+1757532832993,"DEBUG	2025-09-10T19:33:52,993	7466	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	46	processJarsAndFiles is invoked 
+"
+1757532832995,"INFO	2025-09-10T19:33:52,995	7468	com.amazonaws.services.glue.FileDownloader	[main]	95	downloading s3://aws-glue-assets-909817712600-us-east-1/scripts/glue-logs-parse.py file to destination location: /tmp/glue-job-13180705340278510238/glue-logs-parse.py
+"
+1757532833291,"INFO	2025-09-10T19:33:53,291	7764	com.amazonaws.services.glue.utils.AWSS3Utils$	[main]	32	Encoding S3 URI s3://aws-glue-assets-909817712600-us-east-1/scripts/glue-logs-parse.py
+"
+1757532833292,"INFO	2025-09-10T19:33:53,291	7764	com.amazonaws.services.glue.utils.AWSS3Utils$	[main]	37	Encoded S3 URI to s3://aws-glue-assets-909817712600-us-east-1/scripts/glue-logs-parse.py
+"
+1757532833303,"INFO	2025-09-10T19:33:53,302	7775	com.amazonaws.services.glue.FileDownloader	[main]	138	Download bucket: aws-glue-assets-909817712600-us-east-1 key: scripts/glue-logs-parse.py to /tmp/glue-job-13180705340278510238/glue-logs-parse.py with usingProxy: false and isProxyDisabled: true
+"
+1757532834244,"INFO	2025-09-10T19:33:54,244	8717	com.amazonaws.services.glue.FileDownloader	[sdk-async-response-3-0]	145	Object downloaded. Details: GetObjectResponse(AcceptRanges=bytes, LastModified=2025-09-10T19:33:30Z, ContentLength=2871, ETag=""c0d37f1a7287df953934c2064fa58d55"", ContentType=application/octet-stream; charset=UTF-8, ServerSideEncryption=AES256, Metadata={})
+INFO	2025-09-10T19:33:54,244	8717	com.amazonaws.services.glue.launch.helpers.FileManager	[main]	119	Script should be downloaded at /tmp/glue-job-13180705340278510238/glue-logs-parse.py 
+"
+1757532834251,"DEBUG	2025-09-10T19:33:54,251	8724	com.amazonaws.services.glue.launch.helpers.LaunchUtils$	[main]	29	File under getFilesWithExtRecursively is : /tmp/glue-job-13180705340278510238/jars/fysQQH-AwsGlueMLLibs.jar
+"
+1757532834252,"DEBUG	2025-09-10T19:33:54,251	8724	com.amazonaws.services.glue.launch.helpers.LaunchUtils$	[main]	29	File under getFilesWithExtRecursively is : /tmp/glue-job-13180705340278510238/jars/IQlSa5-aws-glue-di-package-5.0.711.jar
+"
+1757532836811,"DEBUG	2025-09-10T19:33:56,811	11284	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	44	Total time taken for creating virtual env 5855 in milliseconds
+"
+1757532836814,"DEBUG	2025-09-10T19:33:56,813	11286	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	78	Python directory file: /tmp/glue-job-13180705340278510238/python/wkUQYg-AwsGlueMLLibs.py.zip
+"
+1757532836814,"DEBUG	2025-09-10T19:33:56,814	11287	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	80	Found DILIbs Python module file with name: wkUQYg-AwsGlueMLLibs.py.zip
+"
+1757532836814,"DEBUG	2025-09-10T19:33:56,814	11287	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	78	Python directory file: /tmp/glue-job-13180705340278510238/python/smtAt5-AWSGlueDataplanePython-5.0.711.py.zip
+DEBUG	2025-09-10T19:33:56,814	11287	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	80	Found DILIbs Python module file with name: smtAt5-AWSGlueDataplanePython-5.0.711.py.zip
+"
+1757532836816,"DEBUG	2025-09-10T19:33:56,815	11288	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	246	Installing zip of wheels
+"
+1757532836816,"INFO	2025-09-10T19:33:56,816	11289	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute unzip /tmp/glue-job-13180705340278510238/python/smtAt5-AWSGlueDataplanePython-5.0.711.py.zip -d /tmp/glue-job-13180705340278510238/python/smtAt5-AWSGlueDataplanePython-5.0.711
+"
+1757532836824,"INFO	2025-09-10T19:33:56,824	11297	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute /usr/bin/bash /tmp/glue-job-13180705340278510238/pythonmodules/pythonmoduleinstaller.sh /tmp/glue_venv --no-index --no-deps /tmp/glue-job-13180705340278510238/python/smtAt5-AWSGlueDataplanePython-5.0.711/amzn_awsgluelibs-5.0.711-py3-none-any.whl
+"
+1757532838168,"DEBUG	2025-09-10T19:33:58,168	12641	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	246	Installing zip of wheels
+"
+1757532838169,"INFO	2025-09-10T19:33:58,169	12642	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute unzip /tmp/glue-job-13180705340278510238/python/wkUQYg-AwsGlueMLLibs.py.zip -d /tmp/glue-job-13180705340278510238/python/wkUQYg-AwsGlueMLLibs
+"
+1757532838181,"INFO	2025-09-10T19:33:58,180	12653	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute /usr/bin/bash /tmp/glue-job-13180705340278510238/pythonmodules/pythonmoduleinstaller.sh /tmp/glue_venv --no-index --no-deps /tmp/glue-job-13180705340278510238/python/wkUQYg-AwsGlueMLLibs/amzn_awsgluemlpythonlibs-1.0-py3-none-any.whl
+"
+1757532840947,"INFO	2025-09-10T19:34:00,947	15420	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	176	Command to Execute /usr/bin/bash /tmp/glue-job-13180705340278510238/pythonmodules/createvenvzip.sh /tmp/glue_venv /tmp/glue-job-13180705340278510238_glue_venv.zip
+"
+1757532841086,"DEBUG	2025-09-10T19:34:01,085	15558	com.amazonaws.services.glue.PythonModuleInstaller	[pool-4-thread-1]	167	Time Taken for prepareVirtualEnvZipFile 140 in milliseconds
+"
+1757532841086,"INFO	2025-09-10T19:34:01,086	15559	com.amazonaws.services.glue.utils.concurrent.PythonModuleTask	[pool-4-thread-1]	39	Setting Up Virtual Env and Application Python Modules has been completed in async mode
+"
+1757532841092,"DEBUG	2025-09-10T19:34:01,091	15564	com.amazonaws.services.glue.PrepareLaunch	[main]	333	prepareCmd is Finished. About to invoke Process Launcher
+"
+1757532841095,"DEBUG	2025-09-10T19:34:01,095	15568	com.amazonaws.services.glue.launch.helpers.JVMPropertiesManager	[main]	129	Python Runner file is copied from /pythonrunner/runscript.py to /tmp/glue-job-13180705340278510238/pythonrunner/runscript.py 
+"
+1757532841098,"DEBUG	2025-09-10T19:34:01,097	15570	com.amazonaws.services.glue.PrepareLaunch	[main]	349	returnList: List(-cp, -Dlog4j.configurationFile=/tmp/glue-job-13180705340278510238/glue-7974250515272191268log4j2.properties, -server, -Xmx10g, -XX:+UseG1GC, -XX:MaxHeapFreeRatio=70, -XX:InitiatingHeapOccupancyPercent=45, -XX:OnOutOfMemoryError=/usr/bin/bash /tmp/glue-job-13180705340278510238/exception_catch/onOOMError.sh %p jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde glue-logs-parse true true, -Dspark.blacklist.decommissioning.enabled=true, -Dspark.metrics.conf.*.source.jvm.class=org.apache.spark.metrics.source.JvmSource, -Dspark.driver.cores=4, -Dspark.hadoop.fs.AbstractFileSystem.s3.impl=org.apache.hadoop.fs.s3.EMRFSDelegate, -Dspark.sql.shuffle.partitions=4, -Dspark.metrics.conf.driver.source.throughput.class=org.apache.spark.metrics.source.ThroughputMetricsSource, -Dspark.hadoop.fs.s3bfs.impl=org.apache.hadoop.fs.s3.S3FileSystem, -Dspark.sql.parquet.output.committer.class=com.amazon.emr.committer.EmrOptimizedSparkSqlParquetOutputCommitter, -Dspark.glue.enable-job-insights=true, -Dspark.sparkmeasure.printToStdout=false, -Dspark.executor.extraClassPath=/usr/lib/hadoop-lzo/lib/*:/usr/lib/hadoop/hadoop-aws.jar:/usr/share/aws/aws-java-sdk/*:/usr/share/aws/emr/emrfs/conf:/usr/share/aws/emr/emrfs/lib/*:/usr/share/aws/emr/emrfs/auxlib/*:/usr/share/aws/emr/goodies/lib/emr-spark-goodies.jar:/usr/share/aws/emr/goodies/lib/emr-serverless-spark-goodies.jar:/usr/share/aws/emr/security/conf:/usr/share/aws/emr/security/lib/*:/usr/share/aws/hmclient/lib/aws-glue-datacatalog-spark-client.jar:/usr/share/java/Hive-JSON-Serde/hive-openx-serde.jar:/usr/share/aws/sagemaker-spark-sdk/lib/sagemaker-spark-sdk.jar:/usr/share/aws/emr/s3select/lib/emr-s3-select-spark-connector.jar:/docker/usr/lib/hadoop-lzo/lib/*:/docker/usr/lib/hadoop/hadoop-aws.jar:/docker/usr/share/aws/aws-java-sdk/*:/docker/usr/share/aws/emr/emrfs/conf:/docker/usr/share/aws/emr/emrfs/lib/*:/docker/usr/share/aws/emr/emrfs/auxlib/*:/docker/usr/share/aws/emr/goodies/lib/emr-spark-goodies.jar:/docker/usr/share/aws/emr/security/conf:/docker/usr/share/aws/emr/security/lib/*:/docker/usr/share/aws/hmclient/lib/aws-glue-datacatalog-spark-client.jar:/docker/usr/share/java/Hive-JSON-Serde/hive-openx-serde.jar:/docker/usr/share/aws/sagemaker-spark-sdk/lib/sagemaker-spark-sdk.jar:/docker/usr/share/aws/emr/s3select/lib/emr-s3-select-spark-connector.jar:/usr/share/aws/redshift/jdbc/RedshiftJDBC.jar:/usr/share/aws/redshift/spark-redshift/lib/*:/usr/share/aws/iceberg/lib/iceberg-emr-common.jar:/usr/share/aws/iceberg/lib/iceberg-spark3-runtime.jar:/usr/share/aws/delta/lib/delta-spark.jar:/usr/share/aws/delta/lib/delta-storage.jar:/usr/lib/hudi/hudi-spark-bundle.jar, -Dspark.glueExceptionAnalysisEventLog.dir=/tmp/glue-exception-analysis-logs/, -Dspark.sql.hive.metastore.sharedPrefixes=software.amazon.awssdk.services.dynamodb, -Dspark.emr-serverless.client.describe.batch.size=100, -Dspark.hadoop.mapred.output.direct.EmrFileSystem=true, -Dspark.glue.glue-libs-temp-dir-path=/tmp/glue-job-13180705340278510238, -Dspark.hadoop.fs.s3n.impl=com.amazon.ws.emr.hadoop.fs.EmrFileSystem, -Dspark.glueJobInsights.enabled=true, -Dspark.metrics.conf.*.sink.GlueCloudwatch.glueVersion=5.0, -Dspark.hadoop.fs.s3.impl=com.amazon.ws.emr.hadoop.fs.EmrFileSystem, -Dspark.hadoop.hive.metastore.warehouse.dir=/tmp/spark-warehouse, -Dspark.pyspark.python=/usr/bin/python3.11, -Dspark.executor.extraLibraryPath=/usr/lib/hadoop/lib/native:/usr/lib/hadoop-lzo/lib/native:/docker/usr/lib/hadoop/lib/native:/docker/usr/lib/hadoop-lzo/lib/native, -Dspark.executor.defaultJavaOptions=-verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+UseParallelGC -XX:InitiatingHeapOccupancyPercent=70 -XX:OnOutOfMemoryError='kill -9 %p', -Dspark.glue.nativeconnectors=, -Dspark.script.location=s3://aws-glue-assets-909817712600-us-east-1/scripts/glue-logs-parse.py, -Dspark.metrics.conf.driver.source.glue.jobPerformance.class=org.apache.spark.metrics.source.PerformanceMetricsSource, -Dspark.master=custom:jes, -Dspark.hadoop.mapreduce.output.fs.optimized.committer.enabled=true, -Dspark.decommissioning.timeout.threshold=20, -Dspark.ui.enabled=false, -Dspark.default.parallelism=4, -Dspark.glue.additionalParams.USER_JARS_FIRST=false, -Dspark.cloudwatch.logging.conf.jobRunId=com.amazonaws.services.glue.launch.helpers.SparkPropsManager@32091c14.LOGGING_JOB_RUN_ID, -Dspark.glue.JOB_RUN_ID=jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde, -Dspark.metrics.conf.*.source.glue.verticalScaling.class=org.apache.spark.metrics.source.VerticalScalingMetricsSource, -Dspark.executor.cores=4, -Dspark.metrics.conf.*.sink.GlueCloudwatch.legacyMetrics=true, -Dspark.submit.customResourceManager.submit.class=org.apache.spark.deploy.emrserverless.submit.EmrServerlessClientApplication, -Dspark.metrics.conf.driver.sink.AWSDILyra.class=org.apache.spark.metrics.sink.AWSDILyraSink, -Dspark.dynamicAllocation.initialExecutors=3, -Dspark.glue.enable-observability-metrics=true, -Dspark.submit.deployMode=client, -Dspark.hadoop.fs.s3.maxConnections=500, -Dspark.ui.custom.executor.log.url=/logs/{{CONTAINER_ID}}/{{FILE_NAME}}.gz, -Dspark.glue.scriptName=glue-logs-parse.py, -Dspark.dynamicAllocation.shuffleTracking.enabled=true, -Dspark.metrics.conf.driver.source.AWSDILyra.class=org.apache.spark.metrics.source.AWSDILyraSource, -Dspark.metrics.conf.*.sink.GlueCloudwatch.proxyPort=-1, -Dspark.metrics.conf.*.sink.GlueCloudwatch.jobRunId=jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde, -Dspark.metrics.conf.*.sink.GlueCloudwatch.class=org.apache.spark.metrics.sink.GlueCloudwatchSink, -Dspark.glue.GLUE_VERSION=5.0, -Dspark.resourceManager.cleanupExpiredHost=true, -Dspark.hadoop.mapreduce.fileoutputcommitter.marksuccessfuljobs=false, -Dspark.files.fetchFailure.unRegisterOutputOnHost=true, -Dspark.glueAppInsightsLog.dir=/tmp/glue-app-insights-logs/, -Dspark.glue.jobLanguage=python, -Dspark.metrics.conf.*.sink.GlueCloudwatch.proxyHost=null, -Dspark.glue.glue-python-libs-dir=/tmp/glue-job-13180705340278510238/python, -Dspark.files.overwrite=true, -Dspark.glue.additionalParams.PROXY_DISABLED_V2=false, -Dspark.driver.host=172.39.95.174, -Dspark.network.timeout=600, -Dspark.eventLog.enabled=true, -Dspark.dynamicAllocation.minExecutors=1, -Dspark.glue.additionalParams.PROXY_DISABLED=false, -Dspark.metrics.conf.*.source.system.class=org.apache.spark.metrics.source.SystemMetricsSource, -Dspark.eventLog.dir=file:///var/log/spark/apps, -Dspark.app.name=nativespark-glue-logs-parse-jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde, -Dspark.blacklist.decommissioning.timeout=1h, -Dspark.sql.emr.internal.extensions=com.amazonaws.emr.spark.EmrSparkSessionExtensions, -Dspark.hadoop.fs.s3.buffer.dir=/tmp/hadoop/s3, -Dspark.history.fs.logDirectory=file:///var/log/spark/apps, -Dspark.archives=/tmp/glue-job-13180705340278510238_glue_venv.zip#python_environment, -Dspark.datasource.redshift.community.trace_id=jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde, -Dspark.glue.USE_PROXY=false, -Dspark.jars=/tmp/glue-job-13180705340278510238/jars/fysQQH-AwsGlueMLLibs.jar,/tmp/glue-job-13180705340278510238/jars/IQlSa5-aws-glue-di-package-5.0.711.jar, -Dspark.hadoop.fs.s3a.connection.maximum=500, -Dspark.hadoop.mapred.output.direct.NativeS3FileSystem=true, -Dspark.hadoop.hive.metastore.client.factory.class=com.amazonaws.glue.catalog.metastore.AWSGlueDataCatalogHiveClientFactory, -Dspark.driver.bindAddress=172.39.95.174, -Dspark.metrics.conf.driver.source.aggregate.class=org.apache.spark.metrics.source.AggregateMetricsSource, -Dspark.dynamicAllocation.maxExecutors=1, -Dspark.sql.catalogImplementation=hive, -Dspark.stage.attempt.ignoreOnDecommissionFetchFailure=true, -Dspark.executor.instances=1, -Dspark.hadoop.fs.s3.customAWSCredentialsProvider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, -Dspark.metrics.conf.driver.source.glue.resourceUtilization.class=org.apache.spark.metrics.source.ResourceUtilizationMetricsSource, -Dspark.hadoop.fs.s3a.aws.credentials.provider=software.amazon.awssdk.auth.credentials.DefaultCredentialsProvider, -Dspark.hado"
+1757532841098,"op.fs.s3.getObject.initialSocketTimeoutMilliseconds=2000, -Dspark.authenticate=true, -Dspark.dynamicAllocation.enabled=false, -Dspark.hadoop.mapreduce.fileoutputcommitter.algorithm.version.emr_internal_use_only.EmrFileSystem=2, -Dspark.shuffle.service.enabled=false, -Dspark.sparkmeasure.outputFormat=json, -Dspark.hadoop.fs.defaultFS=file:///, -Dspark.hadoop.lakeformation.credentials.url=http://localhost:9998/lakeformationcredentials, -Dspark.glue.JOB_NAME=glue-logs-parse, -Dspark.metrics.conf.*.sink.GlueCloudwatch.jobName=glue-logs-parse, -Dspark.metrics.conf.driver.source.glue.jobPerformance.skewnessFactor=5, -Dspark.glue.additionalParams.ADDITIONAL_GLUE_JDK_OPTS=-Xmx10g -XX:+UseG1GC -XX:MaxHeapFreeRatio=70 -XX:InitiatingHeapOccupancyPercent=45, -Dspark.emr-serverless.client.create.batch.size=100, -Dspark.extraListeners=com.amazonaws.services.glueexceptionanalysis.GlueExceptionAnalysisListener,com.amazonaws.services.gluedi.sensei.autodebugging.listeners.AutoDebuggingListener,glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics,glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics, -Dspark.sql.parquet.fs.optimized.committer.optimization-enabled=true, -Dspark.rpc.askTimeout=600, -Dspark.metrics.conf.*.source.s3.class=org.apache.spark.metrics.source.S3FileSystemSource, -Dspark.hadoop.mapreduce.fileoutputcommitter.cleanup-failures.ignored.emr_internal_use_only.EmrFileSystem=true, -Dspark.driver.extraLibraryPath=/usr/lib/hadoop/lib/native:/usr/lib/hadoop-lzo/lib/native:/docker/usr/lib/hadoop/lib/native:/docker/usr/lib/hadoop-lzo/lib/native, -Dspark.history.ui.port=18080, -Dspark.metrics.conf.*.sink.GlueCloudwatch.namespace=Glue, -Dspark.glue.glue-jars-dir=/tmp/glue-job-13180705340278510238/jars, -Dspark.executor.memory=10g, -Dspark.driver.defaultJavaOptions=-XX:OnOutOfMemoryError='kill -9 %p', -Dspark.driver.memory=10g, -Dspark.glue.GLUE_COMMAND_CRITERIA=glueetl, -Dspark.glue.additionalParams.GLUE_LIBS_TEMP_DIR_PATH=/tmp/glue-job-13180705340278510238/, -Dspark.unsafe.sorter.spill.read.ahead.enabled=false, -Dspark.hadoop.parquet.enable.summary-metadata=false, -Dspark.executorEnv.PYTHONPATH=python_environment, -Dspark.driver.extraClassPath=/usr/lib/livy/rsc-jars/*:/usr/lib/livy/repl_2.12-jars/*:/usr/lib/hadoop-lzo/lib/*:/usr/lib/hadoop/hadoop-aws.jar:/usr/share/aws/aws-java-sdk/*:/usr/share/aws/emr/emrfs/conf:/usr/share/aws/emr/emrfs/lib/*:/usr/share/aws/emr/emrfs/auxlib/*:/usr/share/aws/emr/goodies/lib/emr-spark-goodies.jar:/usr/share/aws/emr/goodies/lib/emr-serverless-spark-goodies.jar:/usr/share/aws/emr/security/conf:/usr/share/aws/emr/security/lib/*:/usr/share/aws/hmclient/lib/aws-glue-datacatalog-spark-client.jar:/usr/share/java/Hive-JSON-Serde/hive-openx-serde.jar:/usr/share/aws/sagemaker-spark-sdk/lib/sagemaker-spark-sdk.jar:/usr/share/aws/emr/s3select/lib/emr-s3-select-spark-connector.jar:/docker/usr/lib/hadoop-lzo/lib/*:/docker/usr/lib/hadoop/hadoop-aws.jar:/docker/usr/share/aws/aws-java-sdk/*:/docker/usr/share/aws/emr/emrfs/conf:/docker/usr/share/aws/emr/emrfs/lib/*:/docker/usr/share/aws/emr/emrfs/auxlib/*:/docker/usr/share/aws/emr/goodies/lib/emr-spark-goodies.jar:/docker/usr/share/aws/emr/security/conf:/docker/usr/share/aws/emr/security/lib/*:/docker/usr/share/aws/hmclient/lib/aws-glue-datacatalog-spark-client.jar:/docker/usr/share/java/Hive-JSON-Serde/hive-openx-serde.jar:/docker/usr/share/aws/sagemaker-spark-sdk/lib/sagemaker-spark-sdk.jar:/docker/usr/share/aws/emr/s3select/lib/emr-s3-select-spark-connector.jar:/usr/share/aws/redshift/jdbc/RedshiftJDBC.jar:/usr/share/aws/redshift/spark-redshift/lib/*:/usr/share/aws/iceberg/lib/iceberg-emr-common.jar:/usr/share/aws/iceberg/lib/iceberg-spark3-runtime.jar:/usr/share/aws/delta/lib/delta-spark.jar:/usr/share/aws/delta/lib/delta-storage.jar:/usr/lib/hudi/hudi-spark-bundle.jar, -Dspark.glue.GLUE_TASK_GROUP_ID=tg-5c637ca0ec667b4e2c9f5c2a2d22588c443632a1, -Dspark.emr-serverless.client.release.batch.size=100, -Dspark.files.useFetchCache=false, com.amazonaws.services.glue.ProcessLauncher, --launch-class, org.apache.spark.deploy.PythonRunner, /tmp/glue-job-13180705340278510238/pythonrunner/runscript.py, , /tmp/glue-job-13180705340278510238/glue-logs-parse.py, true, --glue-di-packages-correlation-ids, 20250904-173504_,20250904-173504_,6359168764,6359168764, --job-bookmark-option, job-bookmark-disable, --internal-lib-urls, https://prod-us-east-1-package-distribution-artifacts-bucket.s3.amazonaws.com/004/Glue5.0/aws-glue-dataplane-python/java17/5.0.711/smtAt5-AWSGlueDataplanePython-5.0.711.py.zip?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCJ5X0mu3xMgDZlinlmIyWJkmdhJCZgLQC%2FhgORjmz8%2BQIgEdgM1MOJcJnDsOsV%2FJ0mMm3Se%2FuXtoblbrmdFV2avTAqoAII9f%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMzk3MTI4NjU3OTQiDB5XI7O4nn6DrRMp%2BCr0Aa6ycCmMcRlpoSsHKE%2F2a2x5xSPmpBs%2FpxVGG3QI8tFsAP2Rfkj7vwGT1Jt%2Bh9YyQEzi5s3g%2BkMT1e01qqROZHmjU6QDApbWT0fxCqEZSe3qPm2g0iEjYEB%2FLjcDEI%2BKjcoxSQGy9tvYFArLWLiIH0517412cLDBDD%2BdLzWjH%2BlUOMYp9H2QHhhuJ59%2FeZmhE2IFVdP3l%2BALYozrTuGsASvhPQ8uDbrkmAfZ07JYD6SHjMPotoZHOIUkfzmboqSHhueUmjCBfkHhlrk%2FZy0Zod%2Fkv5SUM%2BeZsAmARkAMSsr6XCqalxEFJPEdq1KVg6%2B2A2Mdu9swkaWHxgY6jwEOKwujqASNzb5rOvDhdhHdpiOLjGS9YmWF6gFqets4n%2BZ46KK5PVWC6sOHLrMxgGpELKRJgbniqF5JIZI%2FGYrQnfmzQvO6z1hJPlBP5jdNkMtODuD9gT2QPD8VnZUZ4c6Z%2FC4XKHSnEO7j31c4NvEcCd6axv9b5EgwJ%2FQpl4wp%2BMOWEenjmvj0Lzr9gwdndg%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250910T193341Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6GDW6YBBP6AOCAP%2F20250910%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=cff9407b16ca0358f491b2214da8662232b427020fd0e0a341e8dfba30009182,https://prod-us-east-1-package-distribution-artifacts-bucket.s3.amazonaws.com/004/Glue5.0/aws-glue-di-libs/java17/5.0.711/IQlSa5-aws-glue-di-package-5.0.711.jar?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCJ5X0mu3xMgDZlinlmIyWJkmdhJCZgLQC%2FhgORjmz8%2BQIgEdgM1MOJcJnDsOsV%2FJ0mMm3Se%2FuXtoblbrmdFV2avTAqoAII9f%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMzk3MTI4NjU3OTQiDB5XI7O4nn6DrRMp%2BCr0Aa6ycCmMcRlpoSsHKE%2F2a2x5xSPmpBs%2FpxVGG3QI8tFsAP2Rfkj7vwGT1Jt%2Bh9YyQEzi5s3g%2BkMT1e01qqROZHmjU6QDApbWT0fxCqEZSe3qPm2g0iEjYEB%2FLjcDEI%2BKjcoxSQGy9tvYFArLWLiIH0517412cLDBDD%2BdLzWjH%2BlUOMYp9H2QHhhuJ59%2FeZmhE2IFVdP3l%2BALYozrTuGsASvhPQ8uDbrkmAfZ07JYD6SHjMPotoZHOIUkfzmboqSHhueUmjCBfkHhlrk%2FZy0Zod%2Fkv5SUM%2BeZsAmARkAMSsr6XCqalxEFJPEdq1KVg6%2B2A2Mdu9swkaWHxgY6jwEOKwujqASNzb5rOvDhdhHdpiOLjGS9YmWF6gFqets4n%2BZ46KK5PVWC6sOHLrMxgGpELKRJgbniqF5JIZI%2FGYrQnfmzQvO6z1hJPlBP5jdNkMtODuD9gT2QPD8VnZUZ4c6Z%2FC4XKHSnEO7j31c4NvEcCd6axv9b5EgwJ%2FQpl4wp%2BMOWEenjmvj0Lzr9gwdndg%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250910T193341Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6GDW6YBBP6AOCAP%2F20250910%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=403d6b18591f31a5560456ab6993fa763cee32db1b86de35b041650997b7ed00,https://prod-us-east-1-package-distribution-artifacts-bucket.s3.amazonaws.com/004/Glue5.0/AwsGlueMLLibsPython/java17/5.0.317/wkUQYg-AwsGlueMLLibs.py.zip?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCJ5X0mu3xMgDZlinlmIyWJkmdhJCZgLQC%2FhgORjmz8%2BQIgEdgM1MOJcJnDsOsV%2FJ0mMm3Se%2FuXtoblbrmdFV2avTAqoAII9f%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMzk3MTI4NjU3OTQiDB5XI7O4nn6DrRMp%2BCr0Aa6ycCmMcRlpoSsHKE%2F2a2x5xSPmpBs%2FpxVGG3QI8tFsAP2Rfkj7vwGT1Jt%2Bh9YyQEzi5s3g%2BkMT1e01qqROZHmjU6QDApbWT0fxCqEZSe3qPm2g0iEjYEB%2FLjcDEI%2BKjcoxSQGy9tvYFArLWLiIH0517412cLDBDD%2BdLzWjH%2BlUOMYp9H2QHhhuJ59%2FeZmhE2IFVdP3l%2BALYozrTuGsASvhPQ8uDbrkmAfZ07JYD6SHjMPotoZHOIUkfzmboqSHhueUmjCBfkHhlrk%2FZy0Zod%2Fkv5SUM%2BeZsAmARkAMSsr6XCqalxEFJPEdq1KVg6%2B2A2Mdu9swkaWHxgY6jwEOKwujqASNzb5rOvDhdhHdpiOLjGS9YmWF6gFqets4n%2BZ46KK5PVWC6sOHLrMxgGpELKRJgbniqF5JIZI%2FGYrQnfmzQvO6z1hJPlBP5jdNkMtODuD9gT2QPD8VnZUZ4c6Z%2FC4XKHSnEO7j31c4NvEcCd6axv9b5EgwJ%2FQpl4wp%2BMOWEenjmvj0Lzr9gwdndg%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250910T193341Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6GDW6YBBP6AOCAP%2F20250910%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=27311be2d0ce491705b6d23b49c96cc2f76d2f356ab290a7ddcafa0c9b219b96,https://prod-us-east-1-package-distribution-artifacts-bucket.s3.amazonaws.com/004/Glue5.0/AwsGlueMLLibs/java17/5.0.317/fysQQH-AwsGlueMLLibs.jar?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCJ5X0mu3xMgDZlinlmIyWJkmdhJCZgLQC%2FhgORjmz8%2BQIgEdgM1MOJcJnDsOsV%2FJ0mMm3Se%2FuXtoblbrmdFV2avTAqoAII9f%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMzk3MTI4NjU3OTQiDB5XI7O4nn6DrRMp%2BCr0Aa6ycCmMcRlpoSsHKE%2F2a2x5xSPmpBs%2FpxVGG3QI8tFsAP2Rfkj7vwGT1Jt%2Bh9YyQEzi5s3g%2BkMT1e01qqROZHmjU6QDApbWT0fxCqEZSe3qPm2g0iEjYEB%2FLjcDEI%2BKjcoxSQGy9tvYFArLWLiIH0517412cLDBDD%2BdLzWjH%2BlUOMYp9H2QHhhuJ59%2FeZmhE2IFVdP3l%2BALYozrTuGsASvhPQ8uDbrkmAfZ07JYD6SHjMPotoZHOIUkfzmboqSHhueUmjCBfkHhlrk%2FZy0Zod%2Fkv5SUM%2BeZsAmARkAMSsr6XCqalxEFJPEdq1KVg6%2B2A2Mdu9swkaWHxgY6jwEOKwujqASNzb5rOvDhdhHdpiOLjGS9YmWF6gFqets4n%2BZ46KK5PVWC6sOHLrMxgGpELKRJgbniqF5JIZI%2FGYrQnfmzQvO6z1hJPlBP5jdNkMtODuD9gT2QPD8VnZUZ4c6Z%2FC4XKHSnEO7j31c4NvEcCd6axv9b5EgwJ%2FQpl4wp%2BMOWEenjmvj0Lzr9gwdndg%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250910T193341Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAU6GDW6YBBP6AOCAP%2F20250910%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=eb7806d76b493f07c5558b82b81f4d49b52cbc8ef6663ace967b7b6349555bad, --JOB_ID, j_d5208dbd3a0f229f63a2058914bf1d22a8744fcf4d834a62a273af72f6c97720, true, --enable-spark-ui, true, --spark-event-logs-path, s3://aws-glue-assets-909817712600-us-east-1/sparkHistoryLogs/, --JOB_RUN_ID, jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde, --tenant-internal, glue, --JOB_NAME, glue-logs-parse, --enable-spark-ui-legacy-path, true, --TempDir, s3://aws-glue-assets-909817712600-us-east-1/temporary/)
+"
+1757532841099,"INFO	2025-09-10T19:34:01,098	15571	com.amazonaws.services.glue.utils.concurrent.GlueConcurrentAsyncProcessingService	[main]	50	shutdownAsyncProcessing has been Started
+"
+1757532841099,"DEBUG	2025-09-10T19:34:01,098	15571	com.amazonaws.services.glue.utils.concurrent.GlueConcurrentAsyncProcessingService	[main]	56	Future Queue Size is :: 0
+"
+1757532841099,"INFO	2025-09-10T19:34:01,098	15571	com.amazonaws.services.glue.utils.concurrent.GlueConcurrentAsyncProcessingService	[main]	76	shutdownAsyncProcessing has been completed
+"
+1757532841102,"Running autoDebugger shutdown hook.
+"
+1757532841666,"Launching ...
+"
+1757532841669,"Wed Sep 10 19:34:01 UTC 2025
+"
+1757532845504,"INFO	2025-09-10T19:34:05,501	3739	com.amazonaws.services.glue.SparkUICleaner	[main]	60	SparkUILogFileCleanerThread started
+"
+1757532845526,"INFO	2025-09-10T19:34:05,526	3764	com.amazonaws.services.glue.LogPusher	[main]	60	standardLogging: true - logs will be written with job run ID or session ID
+"
+1757532845527,"INFO	2025-09-10T19:34:05,527	3765	com.amazonaws.services.glue.LogPusher	[main]	60	legacyLogging: true - logs will be written with spark application ID
+"
+1757532846947,"INFO	2025-09-10T19:34:06,946	5184	com.amazon.ws.emr.hadoop.fs.util.PlatformInfo	[main]	56	Unable to read clusterId from http://localhost:8321/configuration, trying extra instance data file: /var/lib/instance-controller/extraInstanceData.json
+"
+1757532846947,"INFO	2025-09-10T19:34:06,947	5185	com.amazon.ws.emr.hadoop.fs.util.PlatformInfo	[main]	63	Unable to read clusterId from /var/lib/instance-controller/extraInstanceData.json, trying EMR job-flow data file: /var/lib/info/job-flow.json
+"
+1757532846948,"INFO	2025-09-10T19:34:06,948	5186	com.amazon.ws.emr.hadoop.fs.util.PlatformInfo	[main]	71	Unable to read clusterId from /var/lib/info/job-flow.json, out of places to look
+"
+1757532847681,"WARN	2025-09-10T19:34:07,680	5918	com.amazonaws.util.VersionInfoUtils	[main]	85	The AWS SDK for Java 1.x entered maintenance mode starting July 31, 2024 and will reach end of support on December 31, 2025. For more information, see https://aws.amazon.com/blogs/developer/the-aws-sdk-for-java-1-x-is-in-maintenance-mode-effective-july-31-2024/
+You can print where on the file system the AWS SDK for Java 1.x core runtime is located by setting the AWS_JAVA_V1_PRINT_LOCATION environment variable or aws.java.v1.printLocation system property to 'true'.
+This message can be disabled by setting the AWS_JAVA_V1_DISABLE_DEPRECATION_ANNOUNCEMENT environment variable or aws.java.v1.disableDeprecationAnnouncement system property to 'true'.
+The AWS SDK for Java 1.x is being used here:
+at java.base/java.lang.Thread.getStackTrace(Thread.java:1619)
+at com.amazonaws.util.VersionInfoUtils.printDeprecationAnnouncement(VersionInfoUtils.java:81)
+at com.amazonaws.util.VersionInfoUtils.<clinit>(VersionInfoUtils.java:59)
+at com.amazonaws.internal.EC2ResourceFetcher.<clinit>(EC2ResourceFetcher.java:44)
+at com.amazonaws.auth.InstanceMetadataServiceCredentialsFetcher.<init>(InstanceMetadataServiceCredentialsFetcher.java:38)
+at com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:111)
+at com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:91)
+at com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:75)
+at com.amazonaws.auth.InstanceProfileCredentialsProvider.<clinit>(InstanceProfileCredentialsProvider.java:58)
+at com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.initializeProvider(EC2ContainerCredentialsProviderWrapper.java:66)
+at com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.<init>(EC2ContainerCredentialsProviderWrapper.java:55)
+at com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<init>(DefaultAWSCredentialsProviderChain.java:60)
+at com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<clinit>(DefaultAWSCredentialsProviderChain.java:54)
+at java.base/java.lang.Class.forName0(Native Method)
+at java.base/java.lang.Class.forName(Class.java:375)
+at com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getCustomAwsCredentialsProvider(DefaultAWSCredentialsProviderFactory.java:61)
+at com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getAwsCredentialsProviderChain(DefaultAWSCredentialsProviderFactory.java:32)
+at com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getAwsCredentialsProvider(DefaultAWSCredentialsProviderFactory.java:26)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.getAwsCredentialsProvider(EmrFSProdModule.java:81)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.createAmazonS3LiteClient(EmrFSProdModule.java:93)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.createAmazonS3Lite(EmrFSProdModule.java:266)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule.provideAmazonS3Lite(EmrFSBaseModule.java:112)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule$$FastClassByGuice$$1597689.GUICE$TRAMPOLINE(<generated>)
+at com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule$$FastClassByGuice$$1597689.apply(<generated>)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod$FastClassProviderMethod.doProvision(ProviderMethod.java:260)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod.doProvision(ProviderMethod.java:171)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.provision(InternalProviderInstanceBindingImpl.java:185)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.get(InternalProviderInstanceBindingImpl.java:162)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderToInternalFactoryAdapter.get(ProviderToInternalFactoryAdapter.java:40)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingletonScope$1.get(SingletonScope.java:169)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod.doProvision(ProviderMethod.java:171)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.provision(InternalProviderInstanceBindingImpl.java:185)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.get(InternalProviderInstanceBindingImpl.java:162)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderToInternalFactoryAdapter.get(ProviderToInternalFactoryAdapter.java:40)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingletonScope$1.get(SingletonScope.java:169)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleFieldInjector.inject(SingleFieldInjector.java:50)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.MembersInjectorImpl.injectMembers(MembersInjectorImpl.java:146)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:124)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:91)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.FactoryProxy.get(FactoryProxy.java:60)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)
+at com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1134)
+at com.amazon.ws.emr.hadoop.fs.EmrFileSystem.initialize(EmrFileSystem.java:95)
+at org.apache.hadoop.fs.FileSystem.createFileSystem(FileSystem.java:3670)
+at org.apache.hadoop.fs.FileSystem.access$300(FileSystem.java:171)
+at org.apache.hadoop.fs.FileSystem$Cache.getInternal(FileSystem.java:3771)
+at org.apache.hadoop.fs.FileSystem$Cache.get(FileSystem.java:3722)
+at org.apache.hadoop.fs.FileSystem.get(FileSystem.java:564)
+at org.apache.hadoop.fs.Path.getFileSystem(Path.java:374)
+at com.amazonaws.services.glue.LogPusher.<init>(LogPusher.scala:25)
+at com.amazonaws.services.glue.ProcessLauncher.$anonfun$logPusher$3(ProcessLauncher.scala:256)
+at scala.Option.map(Option.scala:230)
+at com.amazonaws.services.glue.ProcessLauncher.$anonfun$logPusher$2(ProcessLauncher.scala:222)
+at scala.Option$WithFilter.flatMap(Option.scala:271)
+at com.amazonaws.services.glue.ProcessLauncher.<init>(ProcessLauncher.scala:213)
+at com.amazonaws.services.glue.ProcessLauncher.<init>(ProcessLauncher.scala:194)
+at com.amazonaws.services.glue.ProcessLauncher$.main(ProcessLauncher.scala:34)
+at com.amazonaws.services.glue.ProcessLauncher.main(ProcessLauncher.scala)
+"
+1757532848276,"INFO	2025-09-10T19:34:08,275	6513	com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory	[main]	72	Unable to create provider using constructor: DefaultAWSCredentialsProviderChain(java.net.URI, org.apache.hadoop.conf.Configuration)
+"
+1757532848546,"INFO	2025-09-10T19:34:08,545	6783	com.amazon.ws.emr.hadoop.fs.util.ClientConfigurationFactory	[main]	85	Set initial getObject socket timeout to 2000 ms.
+"
+1757532849382,"INFO	2025-09-10T19:34:09,382	7620	com.amazonaws.services.glue.utils.EndpointConfig$	[main]	36	 STAGE is prod
+"
+1757532849857,"INFO	2025-09-10T19:34:09,856	8094	com.amazonaws.services.glue.utils.EndpointConfig$	[main]	90	Endpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.us-east-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.us-east-1.amazonaws.com, jes.endpoint=https://glue-jes-prod.us-east-1.amazonaws.com, region=us-east-1}
+"
+1757532849998,"INFO	2025-09-10T19:34:09,997	8235	com.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy	[main]	198	initializing AutoDebuggingProxy
+"
+1757532850075,"INFO	2025-09-10T19:34:10,075	8313	com.amazonaws.services.glue.SafeLogging	[main]	60	Initializing logging subsystem
+"
+1757532852841,"INFO	2025-09-10T19:34:12,841	11079	org.apache.spark.emr.EMRParamSideChannel	[Thread-10]	177	Setting FGAC mode to false
+"
+1757532852885,"INFO	2025-09-10T19:34:12,883	11121	org.apache.spark.SparkContext	[Thread-10]	60	Running Spark version 3.5.4-amzn-0
+"
+1757532852887,"INFO	2025-09-10T19:34:12,886	11124	org.apache.spark.SparkContext	[Thread-10]	60	OS info Linux, 5.10.240-238.959.amzn2.x86_64, amd64
+"
+1757532852889,"INFO	2025-09-10T19:34:12,887	11125	org.apache.spark.SparkContext	[Thread-10]	60	Java version 17.0.16
+"
+1757532852955,"INFO	2025-09-10T19:34:12,954	11192	org.apache.spark.resource.ResourceUtils	[Thread-10]	60	==============================================================
+"
+1757532852958,"INFO	2025-09-10T19:34:12,957	11195	org.apache.spark.resource.ResourceUtils	[Thread-10]	60	No custom resources configured for spark.driver.
+"
+1757532852962,"INFO	2025-09-10T19:34:12,958	11196	org.apache.spark.resource.ResourceUtils	[Thread-10]	60	==============================================================
+"
+1757532852963,"INFO	2025-09-10T19:34:12,962	11200	org.apache.spark.SparkContext	[Thread-10]	60	Submitted application: nativespark-glue-logs-parse-jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde
+"
+1757532853039,"INFO	2025-09-10T19:34:13,038	11276	org.apache.spark.resource.ResourceProfile	[Thread-10]	60	Default ResourceProfile created, executor resources: Map(executorType -> name: executorType, amount: 1, script: , vendor: , cores -> name: cores, amount: 4, script: , vendor: , memory -> name: memory, amount: 10240, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+"
+1757532853074,"INFO	2025-09-10T19:34:13,073	11311	org.apache.spark.resource.ResourceProfile	[Thread-10]	60	Limiting resource is cpus at 4 tasks per executor
+"
+1757532853078,"INFO	2025-09-10T19:34:13,078	11316	org.apache.spark.resource.ResourceProfileManager	[Thread-10]	60	Added ResourceProfile id: 0
+"
+1757532853088,"INFO	2025-09-10T19:34:13,087	11325	org.apache.spark.resource.ResourceProfile	[Thread-10]	60	User executor ResourceProfile created, executor resources: Map(executorType -> name: executorType, amount: 1, script: , vendor: , cores -> name: cores, amount: 4, script: , vendor: , memory -> name: memory, amount: 10240, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+"
+1757532853089,"INFO	2025-09-10T19:34:13,089	11327	org.apache.spark.resource.ResourceProfile	[Thread-10]	60	Limiting resource is cpus at 4 tasks per executor
+"
+1757532853090,"INFO	2025-09-10T19:34:13,089	11327	org.apache.spark.resource.ResourceProfileManager	[Thread-10]	60	Added ResourceProfile id: 1
+"
+1757532853266,"INFO	2025-09-10T19:34:13,265	11503	org.apache.spark.SecurityManager	[Thread-10]	60	Changing view acls to: hadoop
+"
+1757532853267,"INFO	2025-09-10T19:34:13,266	11504	org.apache.spark.SecurityManager	[Thread-10]	60	Changing modify acls to: hadoop
+"
+1757532853268,"INFO	2025-09-10T19:34:13,268	11506	org.apache.spark.SecurityManager	[Thread-10]	60	Changing view acls groups to: 
+"
+1757532853269,"INFO	2025-09-10T19:34:13,268	11506	org.apache.spark.SecurityManager	[Thread-10]	60	Changing modify acls groups to: 
+"
+1757532853270,"INFO	2025-09-10T19:34:13,269	11507	org.apache.spark.SecurityManager	[Thread-10]	60	SecurityManager: authentication enabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+"
+1757532853836,"INFO	2025-09-10T19:34:13,836	12074	org.apache.spark.util.Utils	[Thread-10]	60	Successfully started service 'sparkDriver' on port 33889.
+"
+1757532853966,"INFO	2025-09-10T19:34:13,965	12203	org.apache.spark.SparkEnv	[Thread-10]	60	Registering MapOutputTracker
+"
+1757532854082,"INFO	2025-09-10T19:34:14,081	12319	org.apache.spark.SparkEnv	[Thread-10]	60	Registering BlockManagerMaster
+"
+1757532854133,"INFO	2025-09-10T19:34:14,132	12370	org.apache.spark.storage.BlockManagerMasterEndpoint	[Thread-10]	60	Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+"
+1757532854134,"INFO	2025-09-10T19:34:14,133	12371	org.apache.spark.storage.BlockManagerMasterEndpoint	[Thread-10]	60	BlockManagerMasterEndpoint up
+"
+1757532854150,"INFO	2025-09-10T19:34:14,149	12387	org.apache.spark.SparkEnv	[Thread-10]	60	Registering BlockManagerMasterHeartbeat
+"
+1757532854182,"INFO	2025-09-10T19:34:14,181	12419	org.apache.spark.storage.DiskBlockManager	[Thread-10]	60	Created local directory at /tmp/blockmgr-9bf90ba3-687a-4984-b640-877f5c5f5fed
+"
+1757532854239,"INFO	2025-09-10T19:34:14,238	12476	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	60	MemoryStore started with capacity 5.8 GiB
+"
+1757532854288,"INFO	2025-09-10T19:34:14,287	12525	org.apache.spark.SparkEnv	[Thread-10]	60	Registering OutputCommitCoordinator
+"
+1757532854300,"INFO	2025-09-10T19:34:14,300	12538	org.apache.spark.subresultcache.SubResultCacheManager	[Thread-10]	60	Sub-result caches are disabled.
+"
+1757532854389,"INFO	2025-09-10T19:34:14,388	12626	org.apache.spark.SparkContext	[Thread-10]	60	Added JAR /tmp/glue-job-13180705340278510238/jars/fysQQH-AwsGlueMLLibs.jar at spark://172.39.95.174:33889/jars/fysQQH-AwsGlueMLLibs.jar with timestamp 1757532852845
+"
+1757532854390,"INFO	2025-09-10T19:34:14,390	12628	org.apache.spark.SparkContext	[Thread-10]	60	Added JAR /tmp/glue-job-13180705340278510238/jars/IQlSa5-aws-glue-di-package-5.0.711.jar at spark://172.39.95.174:33889/jars/IQlSa5-aws-glue-di-package-5.0.711.jar with timestamp 1757532852845
+"
+1757532854501,"INFO	2025-09-10T19:34:14,501	12739	org.apache.spark.SparkContext	[Thread-10]	60	Added archive /tmp/glue-job-13180705340278510238_glue_venv.zip#python_environment at spark://172.39.95.174:33889/files/glue-job-13180705340278510238_glue_venv.zip with timestamp 1757532852845
+"
+1757532854520,"INFO	2025-09-10T19:34:14,515	12753	org.apache.spark.util.Utils	[Thread-10]	60	Copying /tmp/glue-job-13180705340278510238_glue_venv.zip to /tmp/spark-75f89d9e-4126-424e-bfc0-68b987e85aa0/glue-job-13180705340278510238_glue_venv.zip
+"
+1757532854570,"INFO	2025-09-10T19:34:14,569	12807	org.apache.spark.SparkContext	[Thread-10]	60	Unpacking an archive /tmp/glue-job-13180705340278510238_glue_venv.zip#python_environment from /tmp/spark-75f89d9e-4126-424e-bfc0-68b987e85aa0/glue-job-13180705340278510238_glue_venv.zip to /tmp/spark-53a5f6ab-db03-4fd5-a75b-4a64d78321f6/userFiles-6f405188-e85b-4f1c-96ea-0c3ac05383d7/python_environment
+"
+1757532855546,"INFO	2025-09-10T19:34:15,545	13783	org.apache.spark.scheduler.cluster.glue.JESClusterManager	[Thread-10]	121	Python path for executors: python_environment
+"
+1757532855570,"INFO	2025-09-10T19:34:15,570	13808	org.apache.spark.deploy.glue.client.GlueRMClientFactory	[Thread-10]	60	JESClusterManager: Initializing JES client with endpoint: https://glue-jes-prod.us-east-1.amazonaws.com
+"
+1757532856914,"INFO	2025-09-10T19:34:16,914	15152	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	JESSchedulerBackend
+"
+1757532857085,"INFO	2025-09-10T19:34:17,084	15322	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	Starting JES Scheduler Backend.
+"
+1757532857088,"INFO	2025-09-10T19:34:17,087	15325	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	Set total expected executors: rpId: 0, numExecs: 1
+"
+1757532857088,"INFO	2025-09-10T19:34:17,088	15326	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	Initial executors are 1
+"
+1757532857111,"INFO	2025-09-10T19:34:17,111	15349	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	60	Creating executors task for application spark-application-1757532856889 with resource profile 0
+"
+1757532857127,"INFO	2025-09-10T19:34:17,127	15365	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	60	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.39.95.174:33889, --executor-id, 1, --app-id, spark-application-1757532856889, --cores, 4, --resourceProfileId, 0)
+"
+1757532857134,"INFO	2025-09-10T19:34:17,134	15372	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	60	creating executor task for executor 1; clientToken gr_tg-5c637ca0ec667b4e2c9f5c2a2d22588c443632a1_e_1_a_spark-application-1757532856889_p_1
+"
+1757532857148,"INFO	2025-09-10T19:34:17,147	15385	org.apache.spark.util.Utils	[Thread-10]	60	Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39239.
+"
+1757532857149,"INFO	2025-09-10T19:34:17,148	15386	org.apache.spark.network.netty.NettyBlockTransferService	[Thread-10]	88	Server created on 172.39.95.174:39239
+"
+1757532857159,"INFO	2025-09-10T19:34:17,158	15396	org.apache.spark.storage.BlockManager	[Thread-10]	60	Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+"
+1757532857182,"INFO	2025-09-10T19:34:17,181	15419	org.apache.spark.storage.BlockManagerMaster	[Thread-10]	60	Registering BlockManager BlockManagerId(driver, 172.39.95.174, 39239, None)
+"
+1757532857186,"INFO	2025-09-10T19:34:17,185	15423	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	60	Registering block manager 172.39.95.174:39239 with 5.8 GiB RAM, BlockManagerId(driver, 172.39.95.174, 39239, None)
+"
+1757532857200,"INFO	2025-09-10T19:34:17,199	15437	org.apache.spark.storage.BlockManagerMaster	[Thread-10]	60	Registered BlockManager BlockManagerId(driver, 172.39.95.174, 39239, None)
+"
+1757532857204,"INFO	2025-09-10T19:34:17,204	15442	org.apache.spark.storage.BlockManager	[Thread-10]	60	Initialized BlockManager: BlockManagerId(driver, 172.39.95.174, 39239, None)
+"
+1757532857246,"INFO	2025-09-10T19:34:17,245	15483	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	60	Sending request to JES
+"
+1757532857933,"INFO	2025-09-10T19:34:17,933	16171	org.apache.spark.metrics.sink.GlueCloudwatchSink	[Thread-10]	16	CloudwatchSink: jobName: glue-logs-parse jobRunId: jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde
+"
+1757532858438,"INFO	2025-09-10T19:34:18,438	16676	org.apache.spark.deploy.history.SingleEventLogFileWriter	[Thread-10]	60	Logging events to file:/var/log/spark/apps/spark-application-1757532856889.inprogress
+"
+1757532858737,"INFO	2025-09-10T19:34:18,736	16974	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	60	createChildTask API response code 200
+"
+1757532858737,"INFO	2025-09-10T19:34:18,737	16975	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	60	executor task g-610893d58935c8b44c0cc07812654541d590305d created for executor 1 in resource profile 0
+"
+1757532858739,"INFO	2025-09-10T19:34:18,738	16976	com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter	[Thread-10]	51	Started file writer for com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter
+"
+1757532858807,"INFO	2025-09-10T19:34:18,806	17044	com.amazonaws.services.gluedi.sensei.autodebugging.writers.AutoDebuggingEventLogFileWriter	[Thread-10]	48	Event log /tmp/SenseiAutoDebuggingSparkEventLog already exists. Overwriting...
+"
+1757532858814,"INFO	2025-09-10T19:34:18,814	17052	com.amazonaws.services.gluedi.sensei.autodebugging.writers.AutoDebuggingEventLogFileWriter	[Thread-10]	62	Started file writer.
+"
+1757532858830,"INFO	2025-09-10T19:34:18,829	17067	glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics	[Thread-10]	173	Using json as serialization format.
+"
+1757532858830,"INFO	2025-09-10T19:34:18,830	17068	glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics	[Thread-10]	195	Writing output to /tmp/stageMetrics_flightRecorder
+"
+1757532858832,"INFO	2025-09-10T19:34:18,832	17070	glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics	[Thread-10]	173	Using json as serialization format.
+"
+1757532858833,"INFO	2025-09-10T19:34:18,833	17071	glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics	[Thread-10]	195	Writing output to /tmp/taskMetrics_flightRecorder
+"
+1757532858834,"INFO	2025-09-10T19:34:18,834	17072	org.apache.spark.SparkContext	[Thread-10]	60	Registered listener com.amazonaws.services.glueexceptionanalysis.GlueExceptionAnalysisListener
+"
+1757532858835,"INFO	2025-09-10T19:34:18,835	17073	org.apache.spark.SparkContext	[Thread-10]	60	Registered listener com.amazonaws.services.gluedi.sensei.autodebugging.listeners.AutoDebuggingListener
+"
+1757532858836,"INFO	2025-09-10T19:34:18,835	17073	org.apache.spark.SparkContext	[Thread-10]	60	Registered listener glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics
+"
+1757532858836,"INFO	2025-09-10T19:34:18,836	17074	org.apache.spark.SparkContext	[Thread-10]	60	Registered listener glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics
+"
+1757532858895,"INFO	2025-09-10T19:34:18,893	17131	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	getDriverLogUrls Map()
+"
+1757532858938,"INFO	2025-09-10T19:34:18,937	17175	org.apache.spark.executor.ExecutorLogUrlHandler	[Thread-10]	60	Fail to renew executor log urls: some of required attributes are missing in app's event log.. Required: Set(CONTAINER_ID) / available: Set(). Falling back to show app's original log urls.
+"
+1757532858946,"INFO	2025-09-10T19:34:18,945	17183	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	60	SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+"
+1757532859805,"INFO	2025-09-10T19:34:19,805	18043	com.amazonaws.services.glue.GlueContext	[Thread-10]	121	GlueMetrics configured and enabled
+"
+1757532859809,"INFO	2025-09-10T19:34:19,808	18046	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	28	ThroughputMetricsSource is initiated
+"
+1757532859812,"INFO	2025-09-10T19:34:19,812	18050	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	53	ResourceUtilizationMetricsSource is initiated
+"
+1757532859814,"INFO	2025-09-10T19:34:19,813	18051	org.apache.spark.metrics.source.StageSkewness	[Thread-10]	29	[Observability] Skewness metric using Skewness Factor = 5
+"
+1757532859816,"INFO	2025-09-10T19:34:19,815	18053	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	68	PerformanceMetricsSource is initiated
+"
+1757532859816,"INFO	2025-09-10T19:34:19,816	18054	com.amazonaws.services.glue.GlueContext	[Thread-10]	129	ObservabilityMetrics configured and enabled
+"
+1757532859872,"INFO	2025-09-10T19:34:19,861	18099	com.amazonaws.services.glue.util.Job$	[Thread-10]	94	runId Method is Invoked 
+"
+1757532859873,"INFO	2025-09-10T19:34:19,872	18110	com.amazonaws.services.glue.util.Job$	[Thread-10]	103	Job run ID under runId method is jr_3d1aea73727ea95e6f044e7332bf898818be3360ba184d448cc55efeccf6cfde 
+"
+1757532859952,"INFO	2025-09-10T19:34:19,952	18190	com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory	[Thread-10]	72	Unable to create provider using constructor: DefaultAWSCredentialsProviderChain(java.net.URI, org.apache.hadoop.conf.Configuration)
+"
+1757532859954,"INFO	2025-09-10T19:34:19,954	18192	com.amazon.ws.emr.hadoop.fs.util.ClientConfigurationFactory	[Thread-10]	85	Set initial getObject socket timeout to 2000 ms.
+"
+1757532859956,"INFO	2025-09-10T19:34:19,956	18194	com.amazonaws.services.glue.util.FileListPersistence	[Thread-10]	37	create FileListPersistence with conf: fs.s3.serverSideEncryption.kms.keyId: None
+"
+1757532859958,"INFO	2025-09-10T19:34:19,958	18196	com.amazonaws.services.glue.utils.EndpointConfig$	[Thread-10]	36	 STAGE is prod
+"
+1757532859964,"INFO	2025-09-10T19:34:19,964	18202	com.amazonaws.services.glue.utils.EndpointConfig$	[Thread-10]	90	Endpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.us-east-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.us-east-1.amazonaws.com, jes.endpoint=https://glue-jes-prod.us-east-1.amazonaws.com, region=us-east-1}
+"
+1757532860008,"INFO	2025-09-10T19:34:20,007	18245	com.amazonaws.services.glue.util.AvroReaderUtil$	[Thread-10]	245	Creating default Avro field parser for version 1.7.
+"
+1757532860285,"INFO	2025-09-10T19:34:20,284	18522	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	60	Block broadcast_0 stored as values in memory (estimated size 243.0 KiB, free 5.8 GiB)
+"
+1757532860404,"INFO	2025-09-10T19:34:20,404	18642	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	60	Block broadcast_0_piece0 stored as bytes in memory (estimated size 40.6 KiB, actual size: 40.6 KiB, free 5.8 GiB)
+"
+1757532860408,"INFO	2025-09-10T19:34:20,407	18645	org.apache.spark.storage.BlockManagerInfo	[dispatcher-BlockManagerMaster]	60	Added broadcast_0_piece0 in memory on 172.39.95.174:39239 (size: 40.6 KiB, free: 5.8 GiB)
+"
+1757532860416,"INFO	2025-09-10T19:34:20,415	18653	org.apache.spark.SparkContext	[Thread-10]	60	Created broadcast 0 from broadcast at DynamoConnection.scala:55
+"
+1757532860436,"INFO	2025-09-10T19:34:20,435	18673	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	60	Block broadcast_1 stored as values in memory (estimated size 243.0 KiB, free 5.8 GiB)
+"
+1757532860455,"INFO	2025-09-10T19:34:20,455	18693	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	60	Block broadcast_1_piece0 stored as bytes in memory (estimated size 40.6 KiB, actual size: 40.6 KiB, free 5.8 GiB)
+"
+1757532860456,"INFO	2025-09-10T19:34:20,456	18694	org.apache.spark.storage.BlockManagerInfo	[dispatcher-BlockManagerMaster]	60	Added broadcast_1_piece0 in memory on 172.39.95.174:39239 (size: 40.6 KiB, free: 5.8 GiB)
+"
+1757532860457,"INFO	2025-09-10T19:34:20,457	18695	org.apache.spark.SparkContext	[Thread-10]	60	Created broadcast 1 from broadcast at DynamoConnection.scala:55
+"
+1757532860459,"INFO	2025-09-10T19:34:20,459	18697	com.amazonaws.services.glue.util.JobBookmark$	[Thread-10]	71	jobbookmark is not enabled, do not init AWSGlueJobBookMarkService
+"
+1757532860485,"INFO	2025-09-10T19:34:20,485	18723	org.apache.spark.sql.internal.SharedState	[Thread-10]	60	spark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.
+"
+1757532860487,"INFO	2025-09-10T19:34:20,487	18725	org.apache.spark.sql.internal.SharedState	[Thread-10]	60	Warehouse path is 'file:/tmp/spark-warehouse'.
+"
+1757532860656,"INFO	2025-09-10T19:34:20,655	18893	org.apache.spark.storage.BlockManagerInfo	[dispatcher-BlockManagerMaster]	60	Removed broadcast_0_piece0 on 172.39.95.174:39239 in memory (size: 40.6 KiB, free: 5.8 GiB)
+"
+1757532860680,"INFO	2025-09-10T19:34:20,680	18918	org.apache.spark.storage.BlockManagerInfo	[dispatcher-BlockManagerMaster]	60	Removed broadcast_1_piece0 on 172.39.95.174:39239 in memory (size: 40.6 KiB, free: 5.8 GiB)
+"
+1757532862311,"INFO	2025-09-10T19:34:22,310	20548	org.opensearch.hadoop.util.Version	[Thread-10]	143	OpenSearch Hadoop v1.2.0 [2a4148055f]
+"
+1757532862583,"INFO	2025-09-10T19:34:22,582	20820	com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory	[Thread-10]	72	Unable to create provider using constructor: DefaultAWSCredentialsProviderChain(java.net.URI, org.apache.hadoop.conf.Configuration)
+"
+1757532862583,"INFO	2025-09-10T19:34:22,583	20821	com.amazon.ws.emr.hadoop.fs.util.ClientConfigurationFactory	[Thread-10]	85	Set initial getObject socket timeout to 2000 ms.
+"
+1757532863547,"INFO	2025-09-10T19:34:23,546	21784	org.apache.spark.sql.execution.datasources.InMemoryFileIndex	[Thread-10]	60	It took 212 ms to list leaf files for 1 paths.
+"
+1757532864666,"INFO	2025-09-10T19:34:24,665	22903	com.amazonaws.services.glue.ProcessLauncher	[main]	60	postprocessing
+"
+1757532864666,"INFO	2025-09-10T19:34:24,666	22904	com.amazonaws.services.glue.ProcessLauncher	[main]	661	Enhance failure reason and emit cloudwatch error metrics.
+"
+1757532864674,"DEBUG	2025-09-10T19:34:24,673	22911	com.amazonaws.services.glue.ProcessLauncher	[main]	666	Original failureReason: 
+"
+1757532864674,"DEBUG	2025-09-10T19:34:24,674	22912	com.amazonaws.services.glue.ProcessLauncher	[main]	667	exceptionErrorMessage is: 
+"
+1757532864691,"INFO	2025-09-10T19:34:24,690	22928	com.amazonaws.services.glue.CloudWatchMetricsEmitter	[main]	34	Emit job error metrics
+"
+1757532864841,"INFO	2025-09-10T19:34:24,841	23079	com.amazonaws.services.glue.LogPusher	[main]	60	stopping
+"
+1757532864844,"INFO	2025-09-10T19:34:24,843	23081	org.apache.spark.SparkContext	[shutdown-hook-0]	60	Invoking stop() from shutdown hook
+"
+1757532864844,"INFO	2025-09-10T19:34:24,844	23082	org.apache.spark.SparkContext	[shutdown-hook-0]	60	SparkContext is stopping with exitCode 0.
+"
+1757532864850,"INFO	2025-09-10T19:34:24,849	23087	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	60	Stopping JES Scheduler Backend.
+"
+1757532864851,"INFO	2025-09-10T19:34:24,851	23089	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	60	Shutting down all executors
+"
+1757532864856,"INFO	2025-09-10T19:34:24,855	23093	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	60	Asking each executor to shut down
+"
+1757532864858,"INFO	2025-09-10T19:34:24,858	23096	com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter	[spark-listener-group-shared]	70	Logs, events processed and insights are written to file /tmp/glue-exception-analysis-logs/spark-application-1757532856889
+"
+1757532864865,"INFO	2025-09-10T19:34:24,864	23102	glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics	[spark-listener-group-shared]	43	Spark application ended, timestamp = 1757532864845
+"
+1757532864865,"WARN	2025-09-10T19:34:24,864	23102	glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics	[spark-listener-group-shared]	57	Writing Stage Metrics data serialized as json to /tmp/stageMetrics_flightRecorder
+"
+1757532864898,"INFO	2025-09-10T19:34:24,897	23135	glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics	[spark-listener-group-shared]	102	Spark application ended, timestamp = 1757532864845
+"
+1757532864898,"INFO	2025-09-10T19:34:24,898	23136	glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics	[spark-listener-group-shared]	116	Writing Task Metrics data serialized as json to /tmp/taskMetrics_flightRecorder
+"
+1757532864906,"INFO	2025-09-10T19:34:24,905	23143	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	60	MapOutputTrackerMasterEndpoint stopped!
+"
+1757532864917,"INFO	2025-09-10T19:34:24,916	23154	org.apache.spark.storage.memory.MemoryStore	[shutdown-hook-0]	60	MemoryStore cleared
+"
+1757532864917,"INFO	2025-09-10T19:34:24,917	23155	org.apache.spark.storage.BlockManager	[shutdown-hook-0]	60	BlockManager stopped
+"
+1757532864920,"INFO	2025-09-10T19:34:24,920	23158	org.apache.spark.storage.BlockManagerMaster	[shutdown-hook-0]	60	BlockManagerMaster stopped
+"
+1757532865339,"INFO	2025-09-10T19:34:25,339	23577	org.apache.spark.scheduler.OutputCommitCoordinator$OutputCommitCoordinatorEndpoint	[dispatcher-event-loop-0]	60	OutputCommitCoordinator stopped!
+"
+1757532865394,"INFO	2025-09-10T19:34:25,393	23631	org.apache.spark.SparkContext	[shutdown-hook-0]	60	Successfully stopped SparkContext
+"
+1757532865395,"INFO	2025-09-10T19:34:25,395	23633	com.amazonaws.services.glue.LogPusher	[shutdown-hook-0]	60	uploading file:///var/log/spark/apps to s3://aws-glue-assets-909817712600-us-east-1/sparkHistoryLogs/
+"
+1757532865494,"ERROR	2025-09-10T19:34:25,488	23726	org.apache.spark.util.Utils	[shutdown-hook-0]	97	Uncaught exception in thread shutdown-hook-0
+java.lang.ExceptionInInitializerError: null
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createAndTrack(TemporaryDirectoriesGenerator.java:125) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createTemporaryDirectories(TemporaryDirectoriesGenerator.java:149) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.s3n.S3NativeFileSystem.create(S3NativeFileSystem.java:368) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1240) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1217) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1098) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:491) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:432) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2647) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2613) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2575) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.EmrFileSystem.copyFromLocalFile(EmrFileSystem.java:518) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazonaws.services.glue.LogPusher.upload(LogPusher.scala:72) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2$adapted(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at scala.Option.foreach(Option.scala:407) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$1(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1978) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) [scala-library-2.12.18.jar:?]
+	at scala.util.Try$.apply(Try.scala:213) [scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188) [spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178) [spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) [?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.lang.Thread.run(Thread.java:840) [?:?]
+Caused by: java.lang.IllegalStateException: Shutdown in progress
+	at java.lang.ApplicationShutdownHooks.add(ApplicationShutdownHooks.java:66) ~[?:?]
+	at java.lang.Runtime.addShutdownHook(Runtime.java:216) ~[?:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoryShutdownHook.<clinit>(TemporaryDirectoryShutdownHook.java:18) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	... 31 more
+"
+1757532865496,"WARN	2025-09-10T19:34:25,494	23732	org.apache.hadoop.util.ShutdownHookManager	[Thread-4]	131	ShutdownHook '' failed, java.util.concurrent.ExecutionException: java.lang.ExceptionInInitializerError
+java.util.concurrent.ExecutionException: java.lang.ExceptionInInitializerError
+	at java.util.concurrent.FutureTask.report(FutureTask.java:122) ~[?:?]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:205) ~[?:?]
+	at org.apache.hadoop.util.ShutdownHookManager.executeShutdown(ShutdownHookManager.java:124) [hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.util.ShutdownHookManager$1.run(ShutdownHookManager.java:95) [hadoop-client-api-3.4.1-amzn-0.jar:?]
+Caused by: java.lang.ExceptionInInitializerError
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createAndTrack(TemporaryDirectoriesGenerator.java:125) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createTemporaryDirectories(TemporaryDirectoriesGenerator.java:149) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.s3n.S3NativeFileSystem.create(S3NativeFileSystem.java:368) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1240) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1217) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1098) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:491) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:432) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2647) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2613) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2575) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.EmrFileSystem.copyFromLocalFile(EmrFileSystem.java:518) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazonaws.services.glue.LogPusher.upload(LogPusher.scala:72) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2$adapted(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at scala.Option.foreach(Option.scala:407) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$1(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1978) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Try$.apply(Try.scala:213) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+Caused by: java.lang.IllegalStateException: Shutdown in progress
+	at java.lang.ApplicationShutdownHooks.add(ApplicationShutdownHooks.java:66) ~[?:?]
+	at java.lang.Runtime.addShutdownHook(Runtime.java:216) ~[?:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoryShutdownHook.<clinit>(TemporaryDirectoryShutdownHook.java:18) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createAndTrack(TemporaryDirectoriesGenerator.java:125) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.files.TemporaryDirectoriesGenerator.createTemporaryDirectories(TemporaryDirectoriesGenerator.java:149) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.s3n.S3NativeFileSystem.create(S3NativeFileSystem.java:368) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1240) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1217) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.create(FileSystem.java:1098) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:491) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileUtil.copy(FileUtil.java:432) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2647) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2613) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at org.apache.hadoop.fs.FileSystem.copyFromLocalFile(FileSystem.java:2575) ~[hadoop-client-api-3.4.1-amzn-0.jar:?]
+	at com.amazon.ws.emr.hadoop.fs.EmrFileSystem.copyFromLocalFile(EmrFileSystem.java:518) ~[emrfs-hadoop-assembly-2.69.0.jar:?]
+	at com.amazonaws.services.glue.LogPusher.upload(LogPusher.scala:72) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$2$adapted(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at scala.Option.foreach(Option.scala:407) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.ShutdownHookManagerWrapper$.$anonfun$addLogPusherHook$1(ShutdownHookManagerWrapper.scala:9) ~[IQlSa5-aws-glue-di-package-5.0.711.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1978) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Try$.apply(Try.scala:213) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178) ~[spark-core_2.12-3.5.4-amzn-0.jar:3.5.4-amzn-0]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+"
