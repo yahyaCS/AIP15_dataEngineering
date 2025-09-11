@@ -89,15 +89,19 @@ Export CloudWatch logs to S3 (CSV), run Glue ETL to clean logs and produce a pro
 
 ![alt text](task1_rides/screenshots/s3_raw_listing.png)
 
-2. **Crawler succeeded screen**
+2. **S3 Processed listings**
+
+![alt text](task1_rides/screenshots/s3_processed_listing.png)
+
+3. **Crawler succeeded screen**
 
 ![alt text](task1_rides/screenshots/glue_crawler_run.png)
 
-3. **Glue Table Schema**
+4. **Glue Table Schema**
 
 ![alt text](task1_rides/screenshots/glue_table_schema.png)
 
-4. **Athena query + result showing sample rows**
+5. **Athena query + result showing sample rows**
 
 ![alt text](task1_rides/screenshots/athena_select_raw.png)
 
