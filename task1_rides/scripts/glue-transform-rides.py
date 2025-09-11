@@ -1,54 +1,85 @@
+from awsglue.context import GlueContext
+from pyspark.context import SparkContext
+from pyspark.sql import functions as F
+from pyspark.sql.types import DoubleType
 import sys
-from pyspark.sql import SparkSession
-from pyspark.sql.functions import regexp_extract, col, to_timestamp, to_date, trim
 
-spark = SparkSession.builder.appName("GlueLogParser").getOrCreate()
+sc = SparkContext()
+glueContext = GlueContext(sc)
+spark = glueContext.spark_session
 
-SOURCE_PATH = "s3://data-engineering-aip15-logs/raw/"   
-DEST_PATH   = "s3://data-engineering-aip15-logs/processed/"        
-DEBUG_PATH  = "s3://data-engineering-aip15-logs/debug/"                        
+s3_input = "s3://data-engineering-aip15/raw/"      
+s3_output = "s3://data-engineering-aip15/processed/rides/"  
+csv_filename = "ncr_ride_bookings.csv"   
 
-df = spark.read.csv(SOURCE_PATH, header=True, inferSchema=True)
+df = (spark.read
+      .option("header", "true")
+      .option("multiLine", "false")
+      .option("encoding", "UTF-8")
+      .csv(s3_input + csv_filename))
 
-schema_str = "\n".join([f"{f.name}: {f.dataType}" for f in df.schema.fields])
-spark.sparkContext.parallelize([schema_str]).coalesce(1).saveAsTextFile(DEBUG_PATH + "schema/")
-df.limit(20).coalesce(1).write.mode("overwrite").option("header", "true").csv(DEBUG_PATH + "sample/")
+for c in df.columns:
+    df = df.withColumn(c, F.when((F.col(c).isin("null","NULL","")), None).otherwise(F.col(c)))
 
-log_col = "message" if "message" in df.columns else "_c1"
+for old in df.columns:
+    new = old.strip().replace(" ", "_").replace("/", "_")
+    df = df.withColumnRenamed(old, new)
 
-patterns = {
-    "timestamp_raw": r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2},\d+)",
-    "log_level": r"^(INFO|DEBUG|WARN|ERROR)",
-    "thread": r"\[(.*?)\]",
-    "class": r"\s([\w.$]+)\s+\[",
-    "line": r"\s(\d+)\s+",
-    "message_clean": r"\]\s\d+\s+(.*)"
-}
+numeric_cols = ["Avg_VTAT","Avg_CTAT","Booking_Value","Ride_Distance","Driver_Ratings","Customer_Rating"]
+for col in numeric_cols:
+    if col in df.columns:
+        df = df.withColumn(col, F.col(col).cast(DoubleType()))
 
-for col_name, pattern in patterns.items():
-    df = df.withColumn(col_name, regexp_extract(col(log_col), pattern, 1))
 
-df = df.withColumn("timestamp", to_timestamp(col("timestamp_raw"), "yyyy-MM-dd'T'HH:mm:ss,SSS"))
-df = df.withColumn("date", to_date(col("timestamp")))
+if "Date" in df.columns and "Time" in df.columns:
+    df = df.withColumn("timestamp", F.to_timestamp(F.concat_ws(" ", F.col("Date"), F.col("Time")), "yyyy-MM-dd HH:mm:ss"))
+else:
+    pass
 
-parsed_df = df.select(
-    "timestamp",
-    "log_level",
-    "thread",
-    "class",
-    "line",
-    "message_clean",
-    "date"
-)
+df = df.withColumn("date", F.date_format(F.col("timestamp"), "yyyy-MM-dd"))
 
-parsed_df = parsed_df.filter(trim(col("message_clean")) != "")
+# Feature engineering
+df = df.withColumn("hour_of_day", F.hour("timestamp"))
+df = df.withColumn("day_of_week", F.date_format(F.col("timestamp"), "E"))  # Mon/Tue
+df = df.withColumn("is_weekend", F.when(F.col("day_of_week").isin("Sat", "Sun"), 1).otherwise(0))
 
-parsed_df.limit(20).coalesce(1).write.mode("overwrite").option("header", "true").csv(DEBUG_PATH + "parsed_sample/")
+# price_per_km with guard
+df = df.withColumn("price_per_km",
+    F.when( (F.col("Ride_Distance").isNull()) | (F.col("Ride_Distance") == 0) | (F.col("Booking_Value").isNull()),
+            None)
+     .otherwise(F.col("Booking_Value") / F.col("Ride_Distance")))
 
-parsed_df.coalesce(1).write \
-    .mode("overwrite") \
-    .option("header", "true") \
-    .csv(DEST_PATH)
+# is_completed flag from Booking_Status
+if "Booking_Status" in df.columns:
+    df = df.withColumn("is_completed", F.when(F.col("Booking_Status") == "Completed", 1).otherwise(0))
+else:
+    df = df.withColumn("is_completed", F.lit(None))
 
-print("Debug outputs written to:", DEBUG_PATH)
-print("Final output written to:", DEST_PATH)
+# driver_rating_bucket (handle nulls)
+df = df.withColumn("driver_rating_bucket",
+    F.when(F.col("Driver_Ratings").isNull(), "unknown")
+     .when(F.col("Driver_Ratings") >= 4.5, "high")
+     .when(F.col("Driver_Ratings") >= 3.0, "medium")
+     .otherwise("low"))
+
+# Reduction: drop extremely sparse columns if they exist
+sparse_to_drop = ["Incomplete_Rides_Reason","Reason_for_cancelling_by_Customer","Driver_Cancellation_Reason"]
+existing_drop = [c for c in sparse_to_drop if c in df.columns]
+df = df.drop(*existing_drop)
+
+keep_cols = ["date","timestamp","Booking_ID","Customer_ID","Vehicle_Type",
+             "Pickup_Location","Drop_Location","Avg_VTAT","Avg_CTAT",
+             "Booking_Value","Ride_Distance","price_per_km","is_completed",
+             "hour_of_day","day_of_week","is_weekend","driver_rating_bucket",
+             "Driver_Ratings","Customer_Rating","Payment_Method"]
+existing_keep = [c for c in keep_cols if c in df.columns]
+df_out = df.select(*existing_keep)
+
+(df_out.repartition(1)  
+ .write
+ .mode("overwrite")
+ .partitionBy("date")
+ .option("compression", "snappy")
+ .parquet(s3_output))
+
+print("Wrote processed data to:", s3_output)
